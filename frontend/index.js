@@ -1,5 +1,3 @@
-//alert("Hello From JS");
-//alert("Hello From JS");
 const users = [
     {
         "name": "John Doe",

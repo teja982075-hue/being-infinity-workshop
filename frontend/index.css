@@ -27,3 +27,27 @@ h1{
   background-color: lightpink;
   outline: 2px solid white;
 }
+#navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 12px 20px;
+  background-color:lightyellow;
+  box-sizing: border-box;
+}
+
+#navbar a {
+  color:midnightblue;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  font-weight: 300;
+  text-decoration: none;
+}
+
+#navbar a:hover {
+  background-color:beige;
+  color: white;
+}
